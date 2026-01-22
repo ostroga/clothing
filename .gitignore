@@ -1,0 +1,48 @@
+# Python virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Node.js dependencies
+node_modules/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# SQLite temporary files (databases themselves are tracked)
+*.db-shm
+*.db-wal
+*.db-journal
+
+# Environment variables
+.env
+.env.local
+
+# Kubeconfig files (contain sensitive data)
+kubeconfig*.txt
+kubeconfig*.yaml
+*.kubeconfig
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+*.cover
+.hypothesis/
